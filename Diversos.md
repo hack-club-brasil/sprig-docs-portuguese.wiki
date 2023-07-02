@@ -1,0 +1,1 @@
+[Canais Slack](Slack) - Uma lista de notáveis canais do Hack Club slack relacionados ao desenvolvimento do Sprig.
