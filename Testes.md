@@ -1,0 +1,2 @@
+* Testagem automatizada
+* Testagem manual
